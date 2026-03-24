@@ -1,112 +1,87 @@
-/* Container Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:host {
+  font-family: 'Inter', sans-serif;
+}
+
 .form-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    background-color: #f4f4f4;
-    padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+}
 
-    form {
-        max-width: 400px;
-        width: 100%;
-        margin: 0 auto;
-        padding: 20px;
-        border: 1px solid #ccc;
-        border-radius: 5px;
-        background-color: #fff;
-        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+form {
+  width: 100%;
+  max-width: 480px;
+  padding: 30px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  animation: fadeUp 0.4s ease;
 
-        h2 {
-            text-align: center;
-            margin-bottom: 20px;
-            font-size: 24px;
-            font-weight: bold;
-            color: #333;
-        }
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+  }
 
-        div {
-            display: flex;
-            flex-direction: column;
-            margin-bottom: 15px;
+  div {
+    margin-bottom: 14px;
 
-            label {
-                margin-bottom: 5px;
-                font-weight: bold;
-                font-size: 14px;
-                color: #333;
-            }
-
-            input[type='text'],
-            input[type='password'],
-            input[type='email'],
-            input[type='number'],
-            input[type='date'],
-            textarea,
-            select {
-                width: 100%;
-                padding: 10px;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                font-size: 14px;
-                box-sizing: border-box;
-
-                &:focus {
-                    border-color: #007bff;
-                    outline: none;
-                    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
-                }
-            }
-
-            .error {
-                margin-top: 5px;
-                font-size: 12px;
-                color: red;
-                text-align: left;
-
-                small {
-                    display: block;
-                }
-            }
-        }
-
-        button[type='submit'] {
-            display: block;
-            width: 100%;
-            padding: 12px;
-            margin-top: 10px;
-            border: none;
-            border-radius: 5px;
-            background-color: #4caf50;
-            color: #fff;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-
-            &:hover {
-                background-color: #45a049;
-            }
-        }
-
-        .success-message {
-            color: #155724;
-            background-color: #d4edda;
-            border: 1px solid #c3e6cb;
-            text-align: center;
-        }
-
-        .error-message {
-            color: #721c24;
-            background-color: #f8d7da;
-            border: 1px solid #f5c6cb;
-            text-align: center;
-        }
-
-        .form-footer {
-            text-align: center;
-            margin: 20px;
-            font-size: 16px;
-            color: #333;
-        }
+    label {
+      font-size: 13px;
+      color: #cbd5f5;
+      margin-bottom: 5px;
+      display: block;
     }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: rgba(255, 255, 255, 0.07);
+      color: #fff;
+
+      &:focus {
+        border-color: #4f46e5;
+        box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.3);
+        outline: none;
+      }
+    }
+
+    .error {
+      font-size: 12px;
+      color: #f87171;
+    }
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #4f46e5;
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+      background: #4338ca;
+    }
+  }
+
+  .form-footer {
+    text-align: center;
+    margin-top: 12px;
+
+    a {
+      color: #818cf8;
+    }
+  }
 }
